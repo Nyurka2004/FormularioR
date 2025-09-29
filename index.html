@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Registro Alineado</title>
+
+</head>
+    <body>
+        <h1> FORMULARIO DE REGISTRO </h1>
+
+    <form action="">
+        <table>
+            <tr>
+                <td> Nombres: </td>
+                <td><input type="text" name="nombres" required></td>
+            </tr>
+            
+            <tr>
+                <td> Número de cédula: </td>
+                <td><input type="text" name="cedula" required></td>
+            </tr>
+          
+            <tr>
+                <td>Fecha de nacimiento:</td>
+                <td><input type="date" name="fecha_nacimiento" required></td>
+            </tr>
+
+            <tr>
+                <td>Ciudad:</td>
+                <td><input type="text" name="ciudad" required></td>
+            </tr>
+
+            <tr>
+                <td>Correo:</td>
+                <td><input type="email" name="correo electronico" required></td>
+            </tr>
+
+            <tr>
+                <td> Teléfono: </td>
+                <td><input type="tel" name="telefono"></td>
+            </tr>
+
+            <tr>
+                <td> Dirección: </td>
+                <td><textarea name= "direccion" rows="3" cols="25"> </textarea></td>
+            </tr>
+
+            <tr>
+                <td> Estado civil: </td>
+                <td>
+                    <select name="estado_civil" required>
+                        <option value="">Seleccione...</option>
+                        <option value="soltero"> Soltero/a </option>
+                        <option value="casado"> Casado/a </option>
+                        <option value="divorciado"> Divorciado/a </option>
+                        <option value="viudo"> Viudo/a </option>
+                        <br>
+                    </select>
+                    <br>
+                </td>
+            </tr>
+            
+            <tr>
+                <td> Etnia: </td>
+                <td>
+                    <select name="etnia" required>
+                        <option value="">Seleccione...</option> 
+                        <option value="mestizo">Mestizo</option> 
+                        <option value="indigena">Indígena</option>
+                        <option value="afroecuatoriano">Afroecuatoriano</option> 
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td> Género: </td>
+                <td class="radio-group">
+                    <label><input type="radio" name="genero" value="masculino" required> Masculino</label> &nbsp;&nbsp;
+                    <label><input type="radio" name="genero" value="femenino"> Femenino</label> &nbsp;&nbsp;
+                    <label><input type="radio" name="genero" value="otro"> Otro</label> &nbsp;&nbsp;
+                </td>
+            </tr>
+
+            <tr>
+                <td> Hábitos: </td>
+                <td class="checkbox-group">
+                    <label><input type="checkbox" name="fuma" value="si"> Fuma</label> &nbsp;&nbsp;
+                    <label><input type="checkbox" name="alcohol" value="si"> Toma alcohol</label> &nbsp;&nbsp;
+                    <label><input type="checkbox" name="drogas" value="si"> Consume drogas</label> &nbsp;&nbsp;
+                    <label><input type="checkbox" name=" otros " value="si"> Otros </label> &nbsp;&nbsp;
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>
+                    <input type="submit" value="Enviar"> &nbsp;&nbsp;&nbsp;
+                    <input type="reset" value="Limpiar">
+                </td>
+            </tr>
+        </table>
+    </form>
+    
+</body>
+</html>
